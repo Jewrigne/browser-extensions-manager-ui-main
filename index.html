@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.css">
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&family=Lexend+Deca:wght@100..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Redressed&display=swap" rel="stylesheet">
+
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  
+  <title>Frontend Mentor | Browser extensions manager UI</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+    <div class="container">
+      <nav class="entete navbar my-3">         <!--EN TETE DE LA PAGE -->
+        <div class="container">
+          <img src="assets/images/logo2.png" alt="Logo" id="logo" class="d-inline-block align-text-top">
+
+          <a class="navbar-brand" id="theme-toggle" href="#">
+          <img src="assets/images/icon-sun.svg" alt="Logo" id="theme-icon" class="d-inline-block align-text-top">
+          </a>
+        </div>
+      </nav>
+
+      <header class="jc-nav my-3">              <!-- MENU DE NAVIGATION  -->
+
+       <nav class="navbar bg-ligth">
+        <div class="container">
+           <a class="navbar-brand">Extensions List</a>
+
+          <div class="filters">
+            <ul class="nav justify-content-end">
+              <li class="nav-item">
+                <a class="filter-link active nav-link" aria-current="page" href="#" data-filter="all">  All</a>
+              </li>
+              <li class="nav-item">
+                <a class="filter-link nav-link " href="#" data-filter="active">Active</a>
+              </li>
+              <li class="nav-item">
+                <a class="filter-link nav-link " href="#" data-filter="inactive">Inactive</a>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+      </nav>
+      </header>
+    </div>
+
+    <section>
+      <div class="container">
+        <div class="jc-row row row-cols-1 row-cols-md-3 g-4">
+          <div class="col d-flex">
+            <div class="card flex-fill">
+              <div class="card-top">
+                <img src="assets/images/logo-devlens.svg" class="card-img-top" alt="...">
+                <div class="text-block">
+                  <h5 class="card-title">DevLens</h5>
+                  <p class="card-text">  Quickly inspect page layouts and visualize element boundaries.</p>
+                </div>
+              </div>
+              <div class="button my-3">
+                <div class="btn button-1"> Remove</div>
+                <div class="button-2">
+                  <div class="form-check form-switch">
+                      <input class="form-check-input" type="checkbox" role="switch" id="flexSwitchCheckDefault">
+                      <label class="form-check-label" for="flexSwitchCheckDefault"></label>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col d-flex">
+            <div class="card flex-fill">
+              <div class="card-top">
+                <img src="assets/images/logo-style-spy.svg" class="card-img-top" alt="...">
+                <div class="text-block">
+                  <h5 class="card-title"> StyleSpy</h5>
+                  <p class="card-text"> Instantly analyze and copy CSS from any webpage element.</p>
+                </div>
+              </div>
+              <div class="button my-3">
+                <div class="btn button-1"> Remove</div>
+                <div class="button-2">
+                  <div class="form-check form-switch">
+                      <input class="form-check-input" type="checkbox" role="switch" id="flexSwitchCheckDefault">
+                      <label class="form-check-label" for="flexSwitchCheckDefault"></label>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col d-flex">
+            <div class="card flex-fill">
+              <div class="card-top">
+                <img src="assets/images/logo-speed-boost.svg" class="card-img-top" alt="...">
+                <div class="text-block">
+                  <h5 class="card-title"> SpeedBoost</h5>
+                  <p class="card-text">Optimizes browser resource usage to accelerate page loading.</p>
+                </div>
+              </div>
+              <div class="button my-3">
+                <div class="btn button-1"> Remove</div>
+                <div class="button-2">
+                  <div class="form-check form-switch">
+                      <input class="form-check-input" type="checkbox" role="switch" id="flexSwitchCheckDefault">
+                      <label class="form-check-label" for="flexSwitchCheckDefault"></label>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col d-flex">
+            <div class="card flex-fill">
+              <div class="card-top">
+                <img src="assets/images/logo-json-wizard.svg" class="card-img-top" alt="...">
+                <div class="text-block">
+                  <h5 class="card-title">JSONWizard</h5>
+                  <p class="card-text">Formats, validates, and prettifies JSON responses in-browser.</p>
+                </div>
+              </div>
+              <div class="button my-3">
+                <div class="btn button-1"> Remove</div>
+                <div class="button-2">
+                  <div class="form-check form-switch">
+                      <input class="form-check-input" type="checkbox" role="switch" id="flexSwitchCheckDefault">
+                      <label class="form-check-label" for="flexSwitchCheckDefault"></label>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="col d-flex">
+            <div class="card flex-fill">
+              <div class="card-top">
+                <img src="assets/images/logo-tab-master-pro.svg" class="card-img-top" alt="...">
+                <div class="text-block">
+                  <h5 class="card-title">TabMaster Pro</h5>
+                  <p class="card-text">Organizes browser tabs into groups and sessions.</p>
+                </div>
+              </div>
+              <div class="button my-3">
+                <div class="btn button-1"> Remove</div>
+                <div class="button-2">
+                  <div class="form-check form-switch">
+                      <input class="form-check-input" type="checkbox" role="switch" id="flexSwitchCheckDefault">
+                      <label class="form-check-label" for="flexSwitchCheckDefault"></label>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="col d-flex">
+            <div class="card flex-fill">
+              <div class="card-top">
+                <img src="assets/images/logo-viewport-buddy.svg" class="card-img-top" alt="...">
+                <div class="text-block">
+                  <h5 class="card-title"> ViewportBuddy</h5>
+                  <p class="card-text">Simulates various screen resolutions directly within the browser.</p>
+                </div>
+              </div>
+              <div class="button my-3">
+                <div class="btn button-1"> Remove</div>
+                <div class="button-2">
+                  <div class="form-check form-switch">
+                      <input class="form-check-input" type="checkbox" role="switch" id="flexSwitchCheckDefault">
+                      <label class="form-check-label" for="flexSwitchCheckDefault"></label>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="col d-flex">
+            <div class="card flex-fill">
+              <div class="card-top">
+                <img src="assets/images/logo-markup-notes.svg" class="card-img-top" alt="...">
+                <div class="text-block">
+                  <h5 class="card-title">Markup Notes</h5>
+                  <p class="card-text">Enables annotation and notes directly onto webpages for collaborative debugging.</p>
+                </div>
+              </div>
+              <div class="button my-3">
+                <div class="btn button-1"> Remove</div>
+                <div class="button-2">
+                  <div class="form-check form-switch">
+                      <input class="form-check-input" type="checkbox" role="switch" id="flexSwitchCheckDefault">
+                      <label class="form-check-label" for="flexSwitchCheckDefault"></label>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="col d-flex">
+            <div class="card flex-fill">
+              <div class="card-top">
+                <img src="assets/images/logo-grid-guides.svg" class="card-img-top" alt="...">
+                <div class="text-block">
+                  <h5 class="card-title">GridGuides</h5>
+                  <p class="card-text">Overlay customizable grids and alignment guides on any webpage.</p>
+                </div>
+              </div>
+              <div class="button my-3">
+                <div class="btn button-1"> Remove</div>
+                <div class="button-2">
+                  <div class="form-check form-switch">
+                      <input class="form-check-input" type="checkbox" role="switch" id="flexSwitchCheckDefault">
+                      <label class="form-check-label" for="flexSwitchCheckDefault"></label>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="col d-flex">
+            <div class="card flex-fill">
+              <div class="card-top">
+                <img src="assets/images/logo-palette-picker.svg" class="card-img-top" alt="...">
+                <div class="text-block">
+                  <h5 class="card-title">Palette Picker</h5>
+                  <p class="card-text">Instantly extracts color palettes from any webpage.</p>
+                </div>
+              </div>
+              <div class="button my-3">
+                <div class="btn button-1"> Remove</div>
+                <div class="button-2">
+                  <div class="form-check form-switch">
+                      <input class="form-check-input" type="checkbox" role="switch" id="flexSwitchCheckDefault">
+                      <label class="form-check-label" for="flexSwitchCheckDefault"></label>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col d-flex">
+            <div class="card flex-fill">
+              <div class="card-top">
+                <img src="assets/images/logo-link-checker.svg" class="card-img-top" alt="...">
+                <div class="text-block">
+                  <h5 class="card-title">LinkChecker</h5>
+                  <p class="card-text">Scans and highlights broken links on any page.</p>
+                </div>
+              </div>
+              <div class="button my-3">
+                <div class="btn button-1"> Remove</div>
+                <div class="button-2">
+                  <div class="form-check form-switch">
+                      <input class="form-check-input" type="checkbox" role="switch" id="flexSwitchCheckDefault">
+                      <label class="form-check-label" for="flexSwitchCheckDefault"></label>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          
+          <div class="col d-flex">
+            <div class="card flex-fill">
+              <div class="card-top">
+                <img src="assets/images/logo-dom-snapshot.svg" class="card-img-top" alt="...">
+                <div class="text-block">
+                  <h5 class="card-title">DOM Snapshot</h5>
+                  <p class="card-text">Capture and export DOM structures quickly.</p>
+                </div>
+              </div>
+              <div class="button my-3">
+                <div class="btn button-1"> Remove</div>
+                <div class="button-2">
+                  <div class="form-check form-switch">
+                      <input class="form-check-input" type="checkbox" role="switch" id="flexSwitchCheckDefault">
+                      <label class="form-check-label" for="flexSwitchCheckDefault"></label>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="col d-flex">
+            <div class="card flex-fill">
+              <div class="card-top">
+                <img src="assets/images/logo-console-plus.svg" class="card-img-top" alt="...">
+                <div class="text-block">
+                  <h5 class="card-title">ConsolePlus</h5>
+                  <p class="card-text">Enhanced developer console with advanced filtering and logging.</p>
+                </div>
+              </div>
+              <div class="button my-3">
+                <div class="btn button-1"> Remove</div>
+                <div class="button-2">
+                  <div class="form-check form-switch">
+                      <input class="form-check-input" type="checkbox" role="switch" id="flexSwitchCheckDefault">
+                      <label class="form-check-label" for="flexSwitchCheckDefault"></label>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+
+
+      </div>
+    </section>
+
+
+  <!-- If you plan to use the JSON file to populate the data dynamically, you can delete the content below -->
+  
+
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="https://github.com/Jewrigne?tab=repositories" target="_blank">Jewrigne Coder</a>.
+  </div>
+
+
+
+
+  <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.js"></script>
+
+<script type="text/javascript">
+document.addEventListener("DOMContentLoaded", () => {
+
+  // Sélection des cartes
+  const cards = document.querySelectorAll(".card");
+
+  // Ajout des événements pour chaque carte
+  cards.forEach(card => {
+    const btnRemove = card.querySelector('.button-1');
+    const btnOne = card.querySelector('.button-2 input[type="checkbox"]'); // on cible le switch directement
+
+    // Quand on clique sur le switch
+    btnOne.addEventListener("change", () => {
+      card.classList.toggle("active", btnOne.checked);
+    });
+
+    // Quand on clique sur Remove
+    btnRemove.addEventListener("click", () => {
+      card.classList.add("fade-out");
+      card.addEventListener('animationend', () => {
+        card.remove();
+      });
+    });
+  });
+
+  // Filtrage
+  const filterlinks = document.querySelectorAll('.filter-link');
+
+  filterlinks.forEach(link => {
+    link.addEventListener('click', (e) => {
+      e.preventDefault();
+
+      const filter = link.getAttribute('data-filter').toLowerCase();
+
+      // Retirer l’état actif des autres liens
+      filterlinks.forEach(l => l.classList.remove("active"));
+      link.classList.add("active");
+
+      // Appliquer le filtre
+      cards.forEach(card => {
+        if (filter === "all") {
+          card.classList.remove('hide');
+        } 
+        else if (filter === "active") {
+          if (card.classList.contains("active")) {
+            card.classList.remove('hide');
+          } else {
+            card.classList.add('hide');
+          }
+        } 
+        else if (filter === "inactive") {
+          if (!card.classList.contains("active")) {
+            card.classList.remove('hide');
+          } else {
+            card.classList.add('hide');
+          }
+        }
+      });
+    });
+  });
+
+
+      // MODE SOMBRE/CLAIR
+
+  const themeToggle = document.getElementById('theme-toggle');
+  const themeIcon = document.getElementById("theme-icon");
+  const monLogo = document.getElementById('logo');
+
+  themeToggle.addEventListener('click', (e) => {
+    e.preventDefault();
+
+    const isClair = document.documentElement.getAttribute("data-theme") === "clair";
+
+    if (isClair) {
+    // Revenir au thème sombre
+    document.documentElement.removeAttribute("data-theme");
+    themeIcon.src = "assets/images/icon-sun.svg"; // image pour le mode sombre
+    themeIcon.alt = "Icône du thème sombre";
+    monLogo.src = "assets/images/logo2.png";
+  } else {
+    //Passer au thème clair
+    document.documentElement.setAttribute("data-theme", "clair");
+    themeIcon.src = "assets/images/icon-moon.svg"; // image pour le mode clair
+    themeIcon.alt = "Icône du thème clair";
+    monLogo.src = "assets/images/logo.svg";
+  }
+  })
+
+
+
+});
+</script>
+
+
+</body>
+</html>
